@@ -1,4 +1,4 @@
-# College PYQ Management System
+# College PYQ Management System(almost complete)
 
 A full-stack MERN (MongoDB, Express, React, Node.js) application for managing college Previous Year Question Papers.
 
